@@ -1,62 +1,110 @@
 # Gizlilik Politikası (Privacy Policy)
 
-**Son Güncelleme:** 3 Haziran 2026
+**Son Güncelleme:** 6 Ekim 2026
 
-**Esma-ül Hüsna** ("Uygulama") mobil uygulaması olarak, kullanıcılarımızın gizliliğine ve kişisel verilerinin güvenliğine en üst düzeyde önem veriyoruz. Bu Gizlilik Politikası, uygulamamızı kullandığınızda hangi verileri topladığımızı, bu verileri nasıl kullandığımızı, sakladığımızı ve veri güvenliğini nasıl sağladığımızı açıklamaktadır.
+**Esma-ül Hüsna** ("Uygulama") mobil uygulaması olarak, kullanıcılarımızın gizliliğine ve kişisel verilerinin güvenliğine önem veriyoruz. Bu Gizlilik Politikası, uygulamamızı kullandığınızda hangi verilerin işlendiğini, bu verilerin nasıl kullanıldığını ve haklarınızı açıklamaktadır.
 
-Uygulamamızı indirip kullanarak, bu politikadaki şartları kabul etmiş olursunuz.
-
----
-
-### 1. Toplanan Veriler ve Kullanım Amaçları
-
-Esma-ül Hüsna uygulaması, gizlilik odaklı ve **yerel öncelikli (local-first)** bir yapıya sahiptir. Bu doğrultuda uygulama kullanımınız sırasında kişisel gizliliğiniz tamamen korunur.
-
-* **Tefekkür Notları ve Favoriler:** Uygulama içerisinde Esma-ül Hüsna isimlerine dair aldığınız özel tefekkür notları ve favoriye eklediğiniz isimler tamamen sizin cihazınızda saklanır. Bu veriler herhangi bir harici sunucuya yedeklenmez, satılmaz veya üçüncü şahıslarla paylaşılmaz. Veritabanı (Room / SQLite) cihazınızın güvenli yerel depolama alanında tutulmaktadır.
-* **Widget ve Saatlik Hatırlatıcı Verileri:** Ekranınıza ekleyeceğiniz saatlik Esma widget'ı ve günlük hatırlatıcı bildirimleri yerel arka plan servisleri (Android AlarmManager ve BroadcastReceiver) kullanılarak cihaz içinde çalıştırılır. Bu özelliklerin çalışması için arka planda hiçbir harici sunucuyla bağlantı kurulmaz veya kullanıcı ID takibi yapılmaz.
-* **Yapay Zeka (Gemini API) Entegrasyonu:** Uygulama bünyesinde sunulan yapay zeka destekli tefekkür veya Esma açıklamaları özellikleri, Google'ın güvenli sunucuları vasıtasıyla gerçekleştirilir. Bu özelliklere gönderilen metin ve talepler, yalnızca talep ettiğiniz tefekkür çıktısını üretmek amacıyla işlenir ve Google gizlilik politikalarına tabidir. Kişisel tanımlayıcı hiçbir bilginiz bu servislerle paylaşılmaz.
+*English summary is available at the end of this page.*
 
 ---
 
-### 2. İzinler ve Amaçları
+### 1. Cihazınızda Saklanan Veriler
 
-Uygulamanın tam fonksiyonel olarak çalışabilmesi için cihazınızdan aşağıdaki standart Android izinleri talep edilebilir:
+Uygulamanın temel özellikleri **yerel öncelikli (local-first)** çalışır. Aşağıdaki veriler **yalnızca cihazınızda** saklanır; tarafımızca herhangi bir sunucuya gönderilmez, satılmaz veya üçüncü kişilerle paylaşılmaz:
 
-* **Bildiirim İzni (POST_NOTIFICATIONS):** Günlük tefekkür hatırlatmalarını alabilmek ve günün Esma'sını kaçırmamanız amacıyla bildirim göndermek için kullanılır. İstediğiniz zaman cihaz ayarlarından bu izni kapatabilirsiniz.
-* **Başlangıçta Çalışma İzni (RECEIVE_BOOT_COMPLETED):** Cihazınız yeniden başladığında, saatlik widget'ın ve günlük hatırlatıcı alarmlarının arka planda kesintisiz çalışabilmesi amacıyla ayarlanmıştır.
+* **Tefekkür notları ve favoriler** (Room / SQLite yerel veritabanı)
+* **Zikir sayaçları, ezber ilerlemesi, test skorları**
+* **Uygulama ayarları** (tema, dil, bildirim sıklığı, sessiz saatler vb.)
 
----
-
-### 3. Üçüncü Taraf İş ortakları ve Servisler
-
-Uygulamanın çalışması veya geliştirilmesi amacıyla kullanılan kütüphaneler (örneğin Jetpack Compose, Room veritabanı, Google Play Hizmetleri vb.) Google'ın standart ve güvenli API altyapılarıdır. Bu servislerin kendi gizlilik sözleşmeleri geçerlidir:
-
-* [Google Play Hizmetleri Gizlilik Politikası](https://policies.google.com/privacy)
+Uygulamayı kaldırdığınızda bu veriler cihazınızdan kalıcı olarak silinir.
 
 ---
 
-### 4. Veri Güvenliği
+### 2. Bildirimler ve Widget
 
-Kullanıcılarımızın yerel cihazlarında saklanan verilerin güvenliğini korumak için Android işletim sisteminin sunduğu standart güvenlik protokolleri ve sandbox (kum havuzu) mimarisi kullanılır. Uygulamamıza harici veya yetkisiz erişimlerin önüne geçmek amacıyla kod karartma (ProGuard) ve modern mühendislik standartları uygulanmıştır. 
-
-Cihazınızı sıfırladığınızda veya uygulamayı kaldırdığınızda, cihazınızda kayıtlı olan tüm tefekkür notlarınız ve favorileriniz otomatik ve kalıcı olarak silinir. Bilgilerinizi başka bir cihaza taşımak isterseniz, cihazlar arası standart yerel Android yedeklemelerini kullanabilirsiniz.
+Günlük hatırlatıcı bildirimleri, dönüş hatırlatıcısı ve ana ekran widget'ı, cihaz içindeki Android servisleri (WorkManager, BroadcastReceiver) ile çalışır. Bu özellikler için harici bir sunucuya bağlantı kurulmaz.
 
 ---
 
-### 5. Çocukların Gizliliği
+### 3. Reklamlar (Google AdMob)
 
-Esma-ül Hüsna her yaştan kullanıcıya hitap eden dini, eğitsel ve manevi bir içerik sunmaktadır. Bilerek ve isteyerek 13 yaşından küçük çocuklardan kişisel bilgi toplamıyoruz. Uygulamamız tamamen çocuk dostudur ve reklam veya uygunsuz içerik içermez.
+Uygulama ücretsizdir ve geliştirilmesine destek olmak amacıyla ana ekranın alt kısmında **Google AdMob** tarafından sağlanan banner reklamlar gösterir.
+
+Reklamların gösterilmesi, ölçülmesi ve sahtekârlığın önlenmesi amacıyla Google AdMob cihazınızdan aşağıdaki verileri toplayabilir ve işleyebilir:
+
+* **Reklam kimliği** (Android Advertising ID) ve diğer cihaz tanımlayıcıları
+* **IP adresi** ve buna dayalı **yaklaşık konum**
+* **Cihaz bilgileri** (model, işletim sistemi sürümü, dil vb.)
+* **Reklam etkileşimleri** (reklamın gösterilmesi, tıklanması) ve tanılama/performans verileri
+
+Bu veriler doğrudan Google tarafından toplanır ve işlenir; tarafımızca saklanmaz. Ayrıntılı bilgi için:
+
+* [Google, iş ortaklarının site veya uygulamalarındaki verileri nasıl kullanır?](https://policies.google.com/technologies/partner-sites)
+* [Google Gizlilik Politikası](https://policies.google.com/privacy)
+
+**Reklam içerik sınırı:** Uygulama, dini ve manevi içeriğine uygun olarak yalnızca genel izleyiciye uygun (G derecesi) reklamlar talep eder.
+
+**Rıza ve tercihleriniz:**
+
+* Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılardan, kişiselleştirilmiş reklamlar için Google'ın Kullanıcı Mesajlaşma Platformu (UMP) aracılığıyla **onay istenir**. Onay vermezseniz yalnızca kişiselleştirilmemiş reklamlar gösterilebilir.
+* Verdiğiniz tercihi istediğiniz zaman uygulama menüsündeki **"Reklam Gizlilik Ayarları"** bölümünden değiştirebilirsiniz.
+* Reklam kimliğinizi cihazınızın **Ayarlar → Google → Reklamlar** (veya **Ayarlar → Gizlilik → Reklamlar**) bölümünden sıfırlayabilir veya silebilirsiniz.
 
 ---
 
-### 6. Gizlilik Politikası Değişiklikleri
+### 4. İzinler ve Amaçları
 
-Zaman zaman gizlilik politikamızı güncelleyebiliriz. Herhangi bir değişiklik durumunda, güncel politikayı bu sayfa üzerinden yayınlayarak sizi bilgilendireceğiz. Değişiklikleri takip etmek için bu politikayı periyodik olarak incelemenizi öneririz.
+* **Bildirim İzni (POST_NOTIFICATIONS):** Günlük tefekkür hatırlatmalarını göndermek için. Cihaz ayarlarından istediğiniz zaman kapatabilirsiniz.
+* **Başlangıçta Çalışma (RECEIVE_BOOT_COMPLETED):** Cihaz yeniden başladığında hatırlatıcıların kesintisiz devam etmesi için.
+* **İnternet ve Ağ Durumu (INTERNET, ACCESS_NETWORK_STATE):** Reklamların yüklenebilmesi için.
+* **Reklam Kimliği (AD_ID):** Google AdMob'un reklam gösterimi ve ölçümü için.
 
 ---
 
-### 7. İletişim
+### 5. Play Store Bağlantıları
 
-Bu Gizlilik Politikası ile ilgili herhangi bir sorunuz, öneriniz veya geri bildiriminiz olması durumunda bizimle iletişime geçebilirsiniz:
+Uygulamadaki "Uygulamayı Puanla" ve "Uygulamayı Paylaş" seçenekleri yalnızca Google Play Store sayfasını açar veya paylaşım menüsünü gösterir. Bu işlemler sırasında tarafımızca herhangi bir veri toplanmaz.
 
+---
+
+### 6. Çocukların Gizliliği
+
+Uygulama 13 yaşından küçük çocuklara yönelik olarak tasarlanmamıştır ve bilerek 13 yaşından küçük çocuklardan kişisel veri toplamayız. 13 yaşından küçük bir çocuğun veri paylaştığını fark etmeniz durumunda aşağıdaki iletişim adresinden bize ulaşabilirsiniz.
+
+---
+
+### 7. Veri Güvenliği
+
+Cihazınızda saklanan veriler Android işletim sisteminin uygulama korumalı alanı (sandbox) içinde tutulur. Uygulama kodu, yetkisiz incelemeye karşı R8/ProGuard ile karartılır.
+
+---
+
+### 8. Haklarınız (KVKK / GDPR)
+
+6698 sayılı Kişisel Verilerin Korunması Kanunu ve (geçerli olduğu durumlarda) Avrupa Birliği Genel Veri Koruma Tüzüğü kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme ve işlemeye itiraz etme haklarına sahipsiniz. Cihazınızda saklanan verileri uygulamayı kaldırarak silebilirsiniz. Reklamlarla ilgili veriler Google tarafından işlendiğinden, bu konudaki talepler için Google'ın gizlilik araçlarını da kullanabilirsiniz.
+
+---
+
+### 9. Gizlilik Politikası Değişiklikleri
+
+Bu politikayı zaman zaman güncelleyebiliriz. Güncel politika her zaman bu sayfada yayınlanır ve "Son Güncelleme" tarihi değiştirilir.
+
+---
+
+### 10. İletişim
+
+* **Geliştirici:** Mustafa Fatih Şen
 * **E-posta:** mfatihsen33@gmail.com
+
+---
+
+## English Summary
+
+**Last updated:** October 6, 2026
+
+* **On-device data:** Your notes, favorites, dhikr counters, memorization progress, quiz scores and settings are stored **only on your device**. We do not collect, sell or share them. Uninstalling the app deletes them.
+* **Notifications & widget:** Run locally on your device (WorkManager); no external server is contacted.
+* **Advertising:** The app shows banner ads provided by **Google AdMob**. AdMob may collect your **advertising ID**, **IP address / approximate location**, **device information** and **ad interaction / diagnostic data** to serve and measure ads and to prevent fraud. This data is processed by Google, not stored by us. See [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). Only ads rated for general audiences (G) are requested.
+* **Consent:** Users in the EEA, UK and Switzerland are asked for consent via Google's User Messaging Platform. You can change your choice anytime from **"Ad Privacy Settings"** in the app menu, and reset or delete your advertising ID in your device settings.
+* **Children:** The app is not directed at children under 13 and we do not knowingly collect personal data from them.
+* **Contact:** Mustafa Fatih Şen — mfatihsen33@gmail.com
