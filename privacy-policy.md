@@ -1,6 +1,6 @@
 # Gizlilik Politikası (Privacy Policy)
 
-**Son Güncelleme:** 6 Ekim 2026
+**Son Güncelleme:** 19 Ekim 2026
 
 **Esma-ül Hüsna** ("Uygulama") mobil uygulaması olarak, kullanıcılarımızın gizliliğine ve kişisel verilerinin güvenliğine önem veriyoruz. Bu Gizlilik Politikası, uygulamamızı kullandığınızda hangi verilerin işlendiğini, bu verilerin nasıl kullanıldığını ve haklarınızı açıklamaktadır.
 
@@ -26,7 +26,18 @@ Günlük hatırlatıcı bildirimleri, dönüş hatırlatıcısı ve ana ekran wi
 
 ---
 
-### 3. Reklamlar (Google AdMob)
+### 3. Kıble Pusulası (Konum)
+
+Kıble pusulası, Kâbe'nin yönünü hesaplamak için cihazınızın **yaklaşık konumunu** kullanır (yalnızca siz izin verirseniz).
+
+* Konumunuz **yalnızca cihazınızda** kıble açısı ve Mekke'ye uzaklık hesabı için kullanılır; **hiçbir sunucuya gönderilmez**, tarafımızca toplanmaz ve üçüncü kişilerle (reklam ağları dahil) paylaşılmaz.
+* Pusulanın bir sonraki açılışta beklemeden çalışması için son yaklaşık konum yalnızca cihazınızda saklanır; uygulamayı kaldırdığınızda silinir.
+* Konum izni isteğe bağlıdır; vermezseniz uygulamanın diğer tüm özellikleri çalışmaya devam eder. İzni istediğiniz zaman cihaz ayarlarından geri alabilirsiniz.
+* Pusula yönü için cihazınızın manyetik alan / hareket sensörleri kullanılır; bu veriler de cihazdan çıkmaz.
+
+---
+
+### 4. Reklamlar (Google AdMob)
 
 Uygulama ücretsizdir ve geliştirilmesine destek olmak amacıyla ana ekranın alt kısmında **Google AdMob** tarafından sağlanan banner reklamlar gösterir.
 
@@ -52,46 +63,47 @@ Bu veriler doğrudan Google tarafından toplanır ve işlenir; tarafımızca sak
 
 ---
 
-### 4. İzinler ve Amaçları
+### 5. İzinler ve Amaçları
 
 * **Bildirim İzni (POST_NOTIFICATIONS):** Günlük tefekkür hatırlatmalarını göndermek için. Cihaz ayarlarından istediğiniz zaman kapatabilirsiniz.
 * **Başlangıçta Çalışma (RECEIVE_BOOT_COMPLETED):** Cihaz yeniden başladığında hatırlatıcıların kesintisiz devam etmesi için.
 * **İnternet ve Ağ Durumu (INTERNET, ACCESS_NETWORK_STATE):** Reklamların yüklenebilmesi için.
 * **Reklam Kimliği (AD_ID):** Google AdMob'un reklam gösterimi ve ölçümü için.
+* **Yaklaşık Konum (ACCESS_COARSE_LOCATION, isteğe bağlı):** Yalnızca kıble pusulası için; konum cihazdan çıkmaz.
 
 ---
 
-### 5. Play Store Bağlantıları
+### 6. Play Store Bağlantıları
 
 Uygulamadaki "Uygulamayı Puanla" ve "Uygulamayı Paylaş" seçenekleri yalnızca Google Play Store sayfasını açar veya paylaşım menüsünü gösterir. Bu işlemler sırasında tarafımızca herhangi bir veri toplanmaz.
 
 ---
 
-### 6. Çocukların Gizliliği
+### 7. Çocukların Gizliliği
 
 Uygulama 13 yaşından küçük çocuklara yönelik olarak tasarlanmamıştır ve bilerek 13 yaşından küçük çocuklardan kişisel veri toplamayız. 13 yaşından küçük bir çocuğun veri paylaştığını fark etmeniz durumunda aşağıdaki iletişim adresinden bize ulaşabilirsiniz.
 
 ---
 
-### 7. Veri Güvenliği
+### 8. Veri Güvenliği
 
 Cihazınızda saklanan veriler Android işletim sisteminin uygulama korumalı alanı (sandbox) içinde tutulur. Uygulama kodu, yetkisiz incelemeye karşı R8/ProGuard ile karartılır.
 
 ---
 
-### 8. Haklarınız (KVKK / GDPR)
+### 9. Haklarınız (KVKK / GDPR)
 
 6698 sayılı Kişisel Verilerin Korunması Kanunu ve (geçerli olduğu durumlarda) Avrupa Birliği Genel Veri Koruma Tüzüğü kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme ve işlemeye itiraz etme haklarına sahipsiniz. Cihazınızda saklanan verileri uygulamayı kaldırarak silebilirsiniz. Reklamlarla ilgili veriler Google tarafından işlendiğinden, bu konudaki talepler için Google'ın gizlilik araçlarını da kullanabilirsiniz.
 
 ---
 
-### 9. Gizlilik Politikası Değişiklikleri
+### 10. Gizlilik Politikası Değişiklikleri
 
 Bu politikayı zaman zaman güncelleyebiliriz. Güncel politika her zaman bu sayfada yayınlanır ve "Son Güncelleme" tarihi değiştirilir.
 
 ---
 
-### 10. İletişim
+### 11. İletişim
 
 * **Geliştirici:** Mustafa Fatih Şen
 * **E-posta:** mfatihsen33@gmail.com
@@ -100,9 +112,10 @@ Bu politikayı zaman zaman güncelleyebiliriz. Güncel politika her zaman bu say
 
 ## English Summary
 
-**Last updated:** October 6, 2026
+**Last updated:** October 19, 2026
 
 * **On-device data:** Your notes, favorites, dhikr counters, memorization progress, quiz scores and settings are stored **only on your device**. We do not collect, sell or share them. Uninstalling the app deletes them.
+* **Qibla compass (optional):** Uses your approximate location only on your device to calculate the Qibla direction; it is never sent to us or anyone else, including ad networks.
 * **Notifications & widget:** Run locally on your device (WorkManager); no external server is contacted.
 * **Advertising:** The app shows banner ads provided by **Google AdMob**. AdMob may collect your **advertising ID**, **IP address / approximate location**, **device information** and **ad interaction / diagnostic data** to serve and measure ads and to prevent fraud. This data is processed by Google, not stored by us. See [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). Only ads rated for general audiences (G) are requested.
 * **Consent:** Users in the EEA, UK and Switzerland are asked for consent via Google's User Messaging Platform. You can change your choice anytime from **"Ad Privacy Settings"** in the app menu, and reset or delete your advertising ID in your device settings.
