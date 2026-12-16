@@ -1,6 +1,6 @@
 # Gizlilik Politikası (Privacy Policy)
 
-**Son Güncelleme:** 13 Aralık 2026
+**Son Güncelleme:** 17 Aralık 2026
 
 **Esma-ül Hüsna** ("Uygulama") mobil uygulaması olarak, kullanıcılarımızın gizliliğine ve kişisel verilerinin güvenliğine önem veriyoruz. Bu Gizlilik Politikası, uygulamamızı kullandığınızda hangi verilerin işlendiğini, bu verilerin nasıl kullanıldığını ve haklarınızı açıklamaktadır.
 
@@ -24,7 +24,7 @@ Uygulamayı kaldırdığınızda bu veriler cihazınızdan kalıcı olarak silin
 
 ### 2. Bildirimler ve Widget
 
-Günlük hatırlatıcı bildirimleri, dönüş hatırlatıcısı, namaz vakti bildirimleri (vakit girişi, vakitten önce hatırlatma, kerahat başlangıcı / bitişi, "kılmadıysan hatırlat", Ramazan'da sahur hatırlatması) ve ana ekran widget'ları, cihaz içindeki Android servisleri (WorkManager, AlarmManager, BroadcastReceiver) ile çalışır. Vakitler cihazınızda hesaplanır; bu özellikler için harici bir sunucuya bağlantı kurulmaz. Bildirimdeki "Kıldım" butonu yalnızca cihazınızdaki namaz takibine işaret koyar.
+Günlük hatırlatıcı bildirimleri, dönüş hatırlatıcısı, namaz vakti bildirimleri (vakit girişi, vakitten önce hatırlatma, kerahat başlangıcı / bitişi, "kılmadıysan hatırlat", Ramazan'da sahur hatırlatması, isteğe bağlı kalıcı "sıradaki vakit" geri sayımı) ve ana ekran widget'ları, cihaz içindeki Android servisleri (WorkManager, AlarmManager, BroadcastReceiver) ile çalışır. Vakitler cihazınızda hesaplanır; bu özellikler için harici bir sunucuya bağlantı kurulmaz. Bildirimdeki "Kıldım" butonu yalnızca cihazınızdaki namaz takibine işaret koyar.
 
 Yenilik duyuruları **Firebase Cloud Messaging** (Google) ile gönderilir; bunun için cihazınıza ait rastgele bir bildirim kimliği Google tarafından işlenir. **Ayarlar → Duyurular** kapatılınca bu kimlik silinir.
 
@@ -53,7 +53,7 @@ Kıble pusulası ve namaz vakitleri, Kâbe'nin yönünü ve bulunduğunuz yerin 
 
 ### 5. Reklamlar (Google AdMob)
 
-Uygulama ücretsizdir ve geliştirilmesine destek olmak amacıyla **Google AdMob** tarafından sağlanan reklamlar gösterir: ekranın altında banner, esma listesinin arasında, esma detayının sonunda ve Namaz sekmesinde "Reklam" etiketli kartlar.
+Uygulama ücretsizdir ve geliştirilmesine destek olmak amacıyla **Google AdMob** tarafından sağlanan reklamlar gösterir: ekranın altında banner, esma listesinin arasında, esma detayının sonunda ve Namaz sekmesinde "Reklam" etiketli kartlar. Ayrıca yalnızca **siz isterseniz** izlenen ödüllü reklamlar vardır ("Geliştiriciye destek ol" ve Günün Sorusu'nda "Bir hak daha"); bunlar kendiliğinden açılmaz, karşılığında yalnızca uygulama içi bir ödül (Destekçi rozeti, ikinci cevap hakkı) verilir.
 
 Reklamların gösterilmesi, ölçülmesi ve sahtekârlığın önlenmesi amacıyla Google AdMob cihazınızdan aşağıdaki verileri toplayabilir ve işleyebilir:
 
@@ -138,14 +138,14 @@ Bu politikayı zaman zaman güncelleyebiliriz. Güncel politika her zaman bu say
 
 ## English Summary
 
-**Last updated:** December 13, 2026
+**Last updated:** December 17, 2026
 
 * **On-device data:** Your notes, favorites, dhikr counters, memorization progress, quiz scores, missed prayer / khatm / surah trackers, prayer tracker ("Prayed" marks), daily progress records and settings are stored **only on your device**. We do not collect, sell or share them. Uninstalling the app deletes them.
 * **Qibla compass and prayer times (optional):** Use your approximate location only on your device to calculate the Qibla direction and prayer times (offline); it is never sent to us or anyone else, including ad networks. Instead of sharing your location you can choose your city in Turkey manually.
 * **Reminders, prayer notifications & widgets:** Run locally on your device (WorkManager, AlarmManager); prayer times are calculated on the device and no external server is contacted. Optional permissions: "Alarms & reminders" (exact timing) and setting a suhoor alarm in your clock app (only when you tap it).
 * **Quran, live stream & sharing:** The app does not contain the Quran text or translation; the Quran section opens Diyanet's Quran portal (kuran.diyanet.gov.tr) in an in-app browser tab, where Diyanet's own policy applies. The Masjid al-Haram live stream opens on YouTube. Shared images (name cards, Ramadan timetable) are created on your device and shared only with the app you choose. Announcements are sent with Firebase Cloud Messaging (Google), which uses a random notification ID; turning off **Settings → Announcements** deletes it.
 * **Usage statistics:** Google Firebase Analytics processes which screens are opened, ad impressions, device/app information, a random app ID and approximate location derived from your IP address. Your notes, favorites, dhikr, the names you read, your location and your prayer tracker are **not** sent. No analytics ID is used in the EEA, UK and Switzerland. You can turn it off in **Settings → Usage statistics**.
-* **Advertising:** The app shows ads provided by **Google AdMob** (a banner, and cards labelled "Ad" in the names list, at the end of a name's page and in the Prayer tab). AdMob may collect your **advertising ID**, **IP address / approximate location**, **device information** and **ad interaction / diagnostic data** to serve and measure ads and to prevent fraud. This data is processed by Google, not stored by us. See [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). Only ads rated for general audiences (G) are requested.
+* **Advertising:** The app shows ads provided by **Google AdMob** (a banner, and cards labelled "Ad" in the names list, at the end of a name's page and in the Prayer tab). Rewarded ads are shown **only when you choose to watch one** ("Support the developer", or "One more try" in the Question of the Day) and give only an in-app reward (Supporter badge, a second answer). AdMob may collect your **advertising ID**, **IP address / approximate location**, **device information** and **ad interaction / diagnostic data** to serve and measure ads and to prevent fraud. This data is processed by Google, not stored by us. See [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). Only ads rated for general audiences (G) are requested.
 * **Consent:** Users in the EEA, UK and Switzerland are asked for consent via Google's User Messaging Platform. You can change your choice anytime from **"Ad Privacy Settings"** in the app menu, and reset or delete your advertising ID in your device settings.
 * **Children:** The app is not directed at children under 13 and we do not knowingly collect personal data from them.
 * **Contact:** Mustafa Fatih Şen — mfatihsen33@gmail.com
