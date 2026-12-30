@@ -1,6 +1,6 @@
 # Gizlilik Politikası (Privacy Policy)
 
-**Son Güncelleme:** 17 Aralık 2026
+**Son Güncelleme:** 30 Aralık 2026
 
 **Esma-ül Hüsna** ("Uygulama") mobil uygulaması olarak, kullanıcılarımızın gizliliğine ve kişisel verilerinin güvenliğine önem veriyoruz. Bu Gizlilik Politikası, uygulamamızı kullandığınızda hangi verilerin işlendiğini, bu verilerin nasıl kullanıldığını ve haklarınızı açıklamaktadır.
 
@@ -16,6 +16,7 @@ Uygulamanın temel özellikleri **yerel öncelikli (local-first)** çalışır. 
 * **Zikir sayaçları, ezber ilerlemesi, test skorları**
 * **Kaza namazı, hatim ve sure ezberi takibi, günlük gelişim kayıtları**
 * **Namaz takibi** ("Kıldım" işaretleri, seri) ve kılınmayan vakitleri kaza borcuna ekleme kayıtları
+* **Oruç takibi ve Kadın Özel kayıtları** (özel gün kayıtları buluta da yedeklenmez)
 * **Uygulama ayarları** (tema, dil, Arapça hat, bildirim sıklığı, sessiz saatler, namaz vakti / kerahat / sahur bildirim tercihleri, hesaplama yöntemi vb.)
 
 Uygulamayı kaldırdığınızda bu veriler cihazınızdan kalıcı olarak silinir.
@@ -138,9 +139,9 @@ Bu politikayı zaman zaman güncelleyebiliriz. Güncel politika her zaman bu say
 
 ## English Summary
 
-**Last updated:** December 17, 2026
+**Last updated:** December 30, 2026
 
-* **On-device data:** Your notes, favorites, dhikr counters, memorization progress, quiz scores, missed prayer / khatm / surah trackers, prayer tracker ("Prayed" marks), daily progress records and settings are stored **only on your device**. We do not collect, sell or share them. Uninstalling the app deletes them.
+* **On-device data:** Your notes, favorites, dhikr counters, memorization progress, quiz scores, missed prayer / khatm / surah trackers, prayer tracker ("Prayed" marks), fasting tracker, "For Women" records (special days, also kept out of cloud backup), daily progress records and settings are stored **only on your device**. We do not collect, sell or share them. Uninstalling the app deletes them.
 * **Qibla compass and prayer times (optional):** Use your approximate location only on your device to calculate the Qibla direction and prayer times (offline); it is never sent to us or anyone else, including ad networks. Instead of sharing your location you can choose your city in Turkey manually.
 * **Reminders, prayer notifications & widgets:** Run locally on your device (WorkManager, AlarmManager); prayer times are calculated on the device and no external server is contacted. Optional permissions: "Alarms & reminders" (exact timing) and setting a suhoor alarm in your clock app (only when you tap it).
 * **Quran, live stream & sharing:** The app does not contain the Quran text or translation; the Quran section opens Diyanet's Quran portal (kuran.diyanet.gov.tr) in an in-app browser tab, where Diyanet's own policy applies. The Masjid al-Haram live stream opens on YouTube. Shared images (name cards, Ramadan timetable) are created on your device and shared only with the app you choose. Announcements are sent with Firebase Cloud Messaging (Google), which uses a random notification ID; turning off **Settings → Announcements** deletes it.
